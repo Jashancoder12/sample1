@@ -10,9 +10,9 @@ import {
   Globe,
   ArrowRight,
   Mail,
-  Instagram,
-  Twitter,
-} from 'lucide-react';
+} from "lucide-react";
+
+import { FaInstagram, FaTwitter } from "react-icons/fa";
 
 // ─── Animated counter hook ──────────────────────────────
 function useCounter(target: number, inView: boolean) {
@@ -397,10 +397,10 @@ export default function AboutPage() {
                 </p>
                 <div className="flex justify-center gap-3 mt-3">
                   <a href="#" className="text-muted hover:text-primary transition-colors" aria-label="Instagram">
-                    <Instagram size={16} />
+                    <FaInstagram size={16} />
                   </a>
                   <a href="#" className="text-muted hover:text-primary transition-colors" aria-label="Twitter">
-                    <Twitter size={16} />
+                    <FaTwitter size={16} />
                   </a>
                 </div>
               </div>

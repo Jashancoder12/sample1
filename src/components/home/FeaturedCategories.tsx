@@ -1,27 +1,35 @@
 'use client';
 
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { motion,type Variants } from 'framer-motion';
 import { categories } from '@/data/products';
-
 const containerVariants = {
-  hidden: { opacity: 0 },
+  hidden: {
+    opacity: 0,
+  },
   visible: {
     opacity: 1,
-    transition: { staggerChildren: 0.08 },
+    transition: {
+      staggerChildren: 0.08,
+    },
   },
-};
-
+} satisfies Variants;
 const cardVariants = {
-  hidden: { opacity: 0, y: 40, scale: 0.95 },
+  hidden: {
+    opacity: 0,
+    y: 40,
+    scale: 0.95,
+  },
   visible: {
     opacity: 1,
     y: 0,
     scale: 1,
-    transition: { duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] },
+    transition: {
+      duration: 0.6,
+      ease: "easeOut",
+    },
   },
-};
-
+} satisfies Variants;
 export default function FeaturedCategories() {
   return (
     <section className="py-20 md:py-28 relative" aria-labelledby="categories-heading">

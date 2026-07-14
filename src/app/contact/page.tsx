@@ -11,11 +11,14 @@ import {
   Send,
   CheckCircle2,
   ChevronDown,
-  Instagram,
-  Twitter,
-  Facebook,
-  Youtube,
-} from 'lucide-react';
+} from "lucide-react";
+
+import {
+  FaInstagram,
+  FaTwitter,
+  FaFacebook,
+  FaYoutube,
+} from "react-icons/fa";
 
 // ─── FAQ Data ───────────────────────────────────────────
 const faqs = [
@@ -128,10 +131,10 @@ export default function ContactPage() {
   ];
 
   const socialLinks = [
-    { icon: <Instagram size={20} />, label: 'Instagram', href: '#' },
-    { icon: <Twitter size={20} />, label: 'Twitter', href: '#' },
-    { icon: <Facebook size={20} />, label: 'Facebook', href: '#' },
-    { icon: <Youtube size={20} />, label: 'YouTube', href: '#' },
+    { icon: <FaInstagram size={20} />, label: 'Instagram', href: '#' },
+    { icon: <FaTwitter size={20} />, label: 'Twitter', href: '#' },
+    { icon: <FaFacebook size={20} />, label: 'Facebook', href: '#' },
+    { icon: <FaYoutube size={20} />, label: 'YouTube', href: '#' },
   ];
 
   return (

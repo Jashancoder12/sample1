@@ -10,6 +10,7 @@ import { useWishlistStore } from '@/store/useWishlistStore';
 interface ProductCardProps {
   product: Product;
   onQuickView?: (product: Product) => void;
+  index?: number;
 }
 
 const CATEGORY_GRADIENTS: Record<ProductCategory, string> = {
